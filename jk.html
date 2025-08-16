@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Digital Fazri</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* Foto Profil */
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 30px auto;
+      border: 5px solid #00cec9;
+      box-shadow: 0 0 20px #6c5ce7, 0 0 40px #00cec9;
+      animation: pulse 3s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px #6c5ce7, 0 0 20px #00cec9; }
+      50% { box-shadow: 0 0 25px #6c5ce7, 0 0 50px #00cec9; }
+      100% { box-shadow: 0 0 10px #6c5ce7, 0 0 20px #00cec9; }
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+
+    .section {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Foto Profil -->
+    <img src="kenangan/foto1.png" alt="Foto Fazri" class="profile-pic">
+
+    <!-- Biodata -->
+    <h1 id="typing"></h1>
+    <p><b>Nama:</b> Fazri Setiansyah</p>
+    <p><b>Status:</b> Siswa yang baru mempelajari tentang ilmu pemrograman</p>
+    <p><b>Cita-cita:</b> Engineer</p>
+    <p><b>Instagram:</b> @zrifazzz</p>
+    <p><b>WhatsApp:</b> 081213743253</p>
+
+    <!-- Tambahan biar panjang scroll -->
+    <div class="section">
+      <h2>Tentang Saya</h2>
+      <p>Saya adalah seorang pelajar yang sedang mendalami dasar-dasar pemrograman. Saya suka belajar hal baru terutama di dunia teknologi.</p>
+      <p>Fokus saya saat ini adalah memahami HTML, CSS, dan JavaScript untuk membangun website sederhana.</p>
+    </div>
+
+    <div class="section">
+      <h2>Skill</h2>
+      <p>- HTML Dasar</p>
+      <p>- CSS Layout & Style</p>
+      <p>- JavaScript Interaktif</p>
+      <p>- Semangat Belajar Tinggi 🔥</p>
+    </div>
+
+    <div class="section">
+      <h2>Visi & Misi</h2>
+      <p>✨ Menjadi seorang software engineer yang bisa membangun aplikasi bermanfaat bagi banyak orang.</p>
+      <p>✨ Terus mengembangkan diri melalui belajar online, praktek, dan proyek nyata.</p>
+    </div>
+
+    <footer>
+      Dibuat dengan ❤️ oleh Fazri
+    </footer>
+  </div>
+
+  <!-- Script JS buat animasi ketik -->
+  <script>
+    const text = "Biodata Digital";
+    let i = 0;
+    function typingEffect() {
+      if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect, 120);
+      }
+    }
+    typingEffect();
+  </script>
+</body>
+</html>
